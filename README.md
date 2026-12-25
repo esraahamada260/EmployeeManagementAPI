@@ -494,7 +494,7 @@ Building backend applications with ASP.NET Core and modern web technologies.
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-esraahamada260-181717?style=for-the-badge&logo=github)](https://github.com/esraahamada260)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/](https://www.linkedin.com/in/esraa-hamada-3494b6245/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esraa-hamada-3494b6245/)
 
 <br/>
 
